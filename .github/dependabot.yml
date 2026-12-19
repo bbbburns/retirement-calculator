@@ -1,5 +1,10 @@
 # Shared Dependabot standard for bbbburns/* Cloudflare Workers repos.
-# Keep the npm "/" block identical across repos; add per-repo entries below it.
+# Dependency tier 1: code runs on requests (the /api/calculate Worker).
+# Tiers: ops systems/dependencies.md; rules: the dependency-sweep skill.
+# Keep the npm "/" block identical across repos except the two lines the tier sets:
+# schedule.interval (tier 1 monthly, tier 2 quarterly, tier 3 monthly) and
+# open-pull-requests-limit (tier 3: 0 = version updates off; else 3).
+# Add per-repo entries below it.
 version: 2
 updates:
   - package-ecosystem: npm
